@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-md-navy: #10367D;
+  --color-md-grey: #EBEBEB;
+  --color-md-gold: #FFC800;
+  --color-md-navy-dark: #0a265a;
+
+  /* Fonts */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui;
+}
+
+/* Base styles to ensure the background is correct */
+@layer base {
+  body {
+    background-color: var(--color-md-grey);
+    color: var(--color-md-navy);
+  }
+}
